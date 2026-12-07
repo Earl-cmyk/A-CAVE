@@ -1,0 +1,41 @@
+date,application_name,usage_duration,access_frequency,time_of_access,source_timestamp,importance_level,urgency_level,habit_name,habit_target,actual_activity,sleep_start,sleep_end,source
+2026-11-24,YouTube,95,8,20:15,2026-11-24 20:15,2,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-24,Google Classroom,50,5,14:00,2026-11-24 14:00,5,4,,60,55,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-24,Spotify,40,6,18:30,2026-11-24 18:30,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,YouTube,110,10,22:10,2026-11-25 22:10,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,Google Classroom,65,6,10:00,2026-11-25 10:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,Messenger,25,12,21:30,2026-11-25 21:30,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,YouTube,85,7,19:45,2026-11-26 19:45,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,Google Classroom,75,7,13:00,2026-11-26 13:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,Messenger,35,14,22:00,2026-11-26 22:00,2,4,,15,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,YouTube,120,11,23:00,2026-11-27 23:00,2,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,Google Classroom,55,4,09:00,2026-11-27 09:00,5,4,,60,55,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,Spotify,50,8,17:00,2026-11-27 17:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,YouTube,90,8,20:30,2026-11-28 20:30,2,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,Google Classroom,80,7,11:00,2026-11-28 11:00,5,3,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,Messenger,20,8,15:00,2026-11-28 15:00,2,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,YouTube,100,9,21:45,2026-11-29 21:45,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,Google Classroom,70,6,16:00,2026-11-29 16:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,Spotify,35,5,18:00,2026-11-29 18:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-24,YouTube,95,8,20:15,2026-11-24 20:15,2,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-24,Google Classroom,50,5,14:00,2026-11-24 14:00,5,4,,60,55,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-24,Spotify,40,6,18:30,2026-11-24 18:30,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,YouTube,110,10,22:10,2026-11-25 22:10,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,Google Classroom,65,6,10:00,2026-11-25 10:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-25,Messenger,25,12,21:30,2026-11-25 21:30,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,YouTube,85,7,19:45,2026-11-26 19:45,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,Google Classroom,75,7,13:00,2026-11-26 13:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-26,Messenger,35,14,22:00,2026-11-26 22:00,2,4,,15,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,YouTube,120,11,23:00,2026-11-27 23:00,2,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,Google Classroom,55,4,09:00,2026-11-27 09:00,5,4,,60,55,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-27,Spotify,50,8,17:00,2026-11-27 17:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,YouTube,90,8,20:30,2026-11-28 20:30,2,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,Google Classroom,80,7,11:00,2026-11-28 11:00,5,3,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-28,Messenger,20,8,15:00,2026-11-28 15:00,2,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,YouTube,100,9,21:45,2026-11-29 21:45,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,Google Classroom,70,6,16:00,2026-11-29 16:00,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-11-29,Spotify,35,5,18:00,2026-11-29 18:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-12-07,Code,0.083583,,12:51:15,2026-12-07T12:51:15+08:00,,,,,,,,windows_foreground_monitor
+2026-12-07,SnippingTool,0.166667,,12:52:20,2026-12-07T12:52:20+08:00,,,,,,,,windows_foreground_monitor
+2026-12-07,chrome,1.0138,,12:52:30,2026-12-07T12:52:30+08:00,,,,,,,,windows_foreground_monitor
+2026-12-07,Code,1.006517,,12:53:31,2026-12-07T12:53:31+08:00,,,,,,,,windows_foreground_monitor

@@ -1,0 +1,4 @@
+date,application_name,usage_duration,access_frequency,day_of_week,previous_usage,previous_frequency,importance_level,urgency_level,usage_limit_minutes,habit_name,habit_target,actual_activity,time_of_access,sleep_start,sleep_end
+2026-12-07,chrome,1.0138,,0,0,0,,,,,,0,12:52:30,,
+2026-12-07,Code,0.083583,,0,0,0,,,,,,0,12:51:15,,
+2026-12-07,SnippingTool,0.166667,,0,0,0,,,,,,0,12:52:20,,

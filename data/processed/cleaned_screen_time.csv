@@ -1,0 +1,4 @@
+date,application_name,usage_duration,access_frequency,time_of_access,source_timestamp,importance_level,urgency_level,habit_name,habit_target,actual_activity,sleep_start,sleep_end,source
+2026-12-07,chrome,1.0138,,12:52:30,2026-12-07T12:52:30+08:00,,,,,,,,windows_foreground_monitor
+2026-12-07,Code,0.083583,,12:51:15,2026-12-07T12:51:15+08:00,,,,,,,,windows_foreground_monitor
+2026-12-07,SnippingTool,0.166667,,12:52:20,2026-12-07T12:52:20+08:00,,,,,,,,windows_foreground_monitor

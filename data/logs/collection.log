@@ -1,0 +1,14 @@
+2026-12-07 12:18:40,213 INFO Collection check at 2026-12-07T12:18:40
+2026-12-07 12:18:40,214 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report; protected system resource logs are not an appropriate substitute. Import an exported CSV instead.
+2026-12-07 12:21:09,312 INFO Collection started from CSV export: C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-12-07 12:21:09,361 INFO Unavailable source fields: habit_name
+2026-12-07 12:21:09,378 INFO Collection succeeded: 18 rows appended; 18 fall within the last 14 days; 0 rejected.
+2026-12-07 12:21:30,074 INFO Collection started from CSV export: C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-12-07 12:21:30,079 INFO Unavailable source fields: habit_name
+2026-12-07 12:21:30,092 INFO Collection succeeded: 18 rows appended; 18 fall within the last 14 days; 0 rejected.
+2026-12-07 12:51:12,782 INFO Collection check at 2026-12-07T12:51:12
+2026-12-07 12:51:12,785 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-07 12:51:20,684 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:52:30,961 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:53:31,773 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:54:32,161 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.

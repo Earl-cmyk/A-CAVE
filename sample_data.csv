@@ -1,0 +1,19 @@
+date,application_name,usage_duration,access_frequency,time_of_access,day_of_usage,habit_target,actual_activity,importance_level,urgency_level,sleep_start,sleep_end
+2026-11-24,YouTube,95,8,20:15,Tuesday,30,25,2,1,23:00,07:00
+2026-11-24,Google Classroom,50,5,14:00,Tuesday,60,55,5,4,23:00,07:00
+2026-11-24,Spotify,40,6,18:30,Tuesday,30,30,3,1,23:00,07:00
+2026-11-25,YouTube,110,10,22:10,Wednesday,30,20,2,1,23:00,07:00
+2026-11-25,Google Classroom,65,6,10:00,Wednesday,60,60,5,4,23:00,07:00
+2026-11-25,Messenger,25,12,21:30,Wednesday,15,15,2,4,23:00,07:00
+2026-11-26,YouTube,85,7,19:45,Thursday,30,30,2,1,23:00,07:00
+2026-11-26,Google Classroom,75,7,13:00,Thursday,60,60,5,4,23:00,07:00
+2026-11-26,Messenger,35,14,22:00,Thursday,15,10,2,4,23:00,07:00
+2026-11-27,YouTube,120,11,23:00,Friday,30,15,2,1,23:00,07:00
+2026-11-27,Google Classroom,55,4,09:00,Friday,60,55,5,4,23:00,07:00
+2026-11-27,Spotify,50,8,17:00,Friday,30,30,3,1,23:00,07:00
+2026-11-28,YouTube,90,8,20:30,Saturday,30,25,2,1,23:00,07:00
+2026-11-28,Google Classroom,80,7,11:00,Saturday,60,60,5,3,23:00,07:00
+2026-11-28,Messenger,20,8,15:00,Saturday,15,15,2,2,23:00,07:00
+2026-11-29,YouTube,100,9,21:45,Sunday,30,20,2,1,23:00,07:00
+2026-11-29,Google Classroom,70,6,16:00,Sunday,60,60,5,4,23:00,07:00
+2026-11-29,Spotify,35,5,18:00,Sunday,30,30,3,1,23:00,07:00

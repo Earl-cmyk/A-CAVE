@@ -1,0 +1,44 @@
+2026-12-07 12:18:40,213 INFO Collection check at 2026-12-07T12:18:40
+2026-12-07 12:18:40,214 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report; protected system resource logs are not an appropriate substitute. Import an exported CSV instead.
+2026-12-07 12:18:40,220 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:18:43,889 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:18:49,504 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:19:15,593 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:09,312 INFO Collection started from CSV export: C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-12-07 12:21:09,361 INFO Unavailable source fields: habit_name
+2026-12-07 12:21:09,378 INFO Collection succeeded: 18 rows appended; 18 fall within the last 14 days; 0 rejected.
+2026-12-07 12:21:17,918 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:30,074 INFO Collection started from CSV export: C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\sample_data.csv
+2026-12-07 12:21:30,079 INFO Unavailable source fields: habit_name
+2026-12-07 12:21:30,092 INFO Collection succeeded: 18 rows appended; 18 fall within the last 14 days; 0 rejected.
+2026-12-07 12:21:30,143 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:56,845 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:57,041 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:57,244 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:21:57,418 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:33,640 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:37,626 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:38,451 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:38,634 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:38,827 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:22:38,987 INFO Data refreshed: 18 cleaned records, 18 daily app records, 0 skipped; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:51:12,782 INFO Collection check at 2026-12-07T12:51:12
+2026-12-07 12:51:12,785 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-07 12:51:12,930 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:51:15,666 INFO Foreground tracker started; idle cutoff is 120 seconds.
+2026-12-07 12:51:15,938 INFO Data refreshed: 0 cleaned records, 0 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-07 12:51:20,684 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:51:20,685 INFO Foreground usage checkpoint saved; total segments=1.
+2026-12-07 12:51:55,219 INFO Foreground tracker paused by the user.
+2026-12-07 12:51:55,539 INFO Data refreshed: 1 cleaned records, 1 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 1, 'time_of_access': 0, 'importance_level': 1, 'urgency_level': 1}
+2026-12-07 12:51:57,277 INFO Foreground tracker resumed by the user.
+2026-12-07 12:51:57,319 INFO Data refreshed: 1 cleaned records, 1 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 1, 'time_of_access': 0, 'importance_level': 1, 'urgency_level': 1}
+2026-12-07 12:52:16,065 INFO Data refreshed: 1 cleaned records, 1 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 1, 'time_of_access': 0, 'importance_level': 1, 'urgency_level': 1}
+2026-12-07 12:52:30,961 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:52:30,962 INFO Foreground usage checkpoint saved; total segments=2.
+2026-12-07 12:53:16,244 INFO Data refreshed: 2 cleaned records, 2 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-07 12:53:31,773 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:53:31,773 INFO Foreground usage checkpoint saved; total segments=3.
+2026-12-07 12:54:17,858 INFO Data refreshed: 3 cleaned records, 3 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 3, 'time_of_access': 0, 'importance_level': 3, 'urgency_level': 3}
+2026-12-07 12:54:32,161 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-07 12:54:32,161 INFO Foreground usage checkpoint saved; total segments=4.
