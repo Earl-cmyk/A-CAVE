@@ -1,0 +1,30 @@
+ lv date,application_name,usage_duration,access_frequency,time_of_access,day_of_usage,habit_target,actual_activity,importance_level,urgency_level,sleep_start,sleep_end
+2026-12-12,YouTube,105,5,22:10,Saturday,30,26,2,1,23:00,07:00
+2026-12-12,Google Classroom,109,9,14:00,Saturday,60,35,5,4,23:00,07:00
+2026-12-12,Messenger,53,10,22:00,Saturday,15,13,2,4,23:00,07:00
+2026-12-12,Spotify,38,5,07:30,Saturday,30,25,3,1,23:00,07:00
+2026-12-13,YouTube,145,11,21:00,Sunday,30,15,2,1,23:00,07:00
+2026-12-13,Google Classroom,86,4,16:20,Sunday,60,53,5,4,23:00,07:00
+2026-12-13,Messenger,75,4,08:30,Sunday,15,15,2,4,23:00,07:00
+2026-12-13,Spotify,53,10,15:10,Sunday,30,25,3,1,23:00,07:00
+2026-12-14,YouTube,101,4,18:40,Monday,30,27,2,1,23:00,07:00
+2026-12-14,Google Classroom,57,7,09:00,Monday,60,59,5,4,23:00,07:00
+2026-12-14,Messenger,48,9,12:15,Monday,15,14,2,4,23:00,07:00
+2026-12-15,YouTube,117,4,19:45,Tuesday,30,24,2,1,23:00,07:00
+2026-12-15,Google Classroom,76,9,10:00,Tuesday,60,51,5,4,23:00,07:00
+2026-12-15,Messenger,63,8,17:45,Tuesday,15,15,2,4,23:00,07:00
+2026-12-15,Spotify,42,4,18:30,Tuesday,30,15,3,1,23:00,07:00
+2026-12-16,YouTube,135,3,20:15,Wednesday,30,24,2,1,23:00,07:00
+2026-12-16,Google Classroom,108,3,13:00,Wednesday,60,39,5,4,23:00,07:00
+2026-12-16,Messenger,63,4,21:30,Wednesday,15,12,2,4,23:00,07:00
+2026-12-16,Spotify,53,9,20:00,Wednesday,30,25,3,1,23:00,07:00
+2026-12-17,YouTube,121,3,22:10,Thursday,30,21,2,1,23:00,07:00
+2026-12-17,Google Classroom,108,7,14:00,Thursday,60,30,5,4,23:00,07:00
+2026-12-17,Messenger,79,14,22:00,Thursday,15,12,2,4,23:00,07:00
+2026-12-17,Spotify,45,3,07:30,Thursday,30,16,3,1,23:00,07:00
+2026-12-17,TikTok,36,4,20:30,Thursday,20,11,1,1,23:00,07:00
+2026-12-18,YouTube,165,9,21:00,Friday,30,20,2,1,23:00,07:00
+2026-12-18,Google Classroom,103,3,16:20,Friday,60,50,5,4,23:00,07:00
+2026-12-18,Messenger,60,3,08:30,Friday,15,9,2,4,23:00,07:00
+2026-12-18,Spotify,51,10,15:10,Friday,30,23,3,1,23:00,07:00
+2026-12-18,Facebook,33,8,19:10,Friday,20,18,2,2,23:00,07:00

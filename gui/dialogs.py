@@ -60,6 +60,8 @@ def edit_habit(parent, existing=None):
     return _form(parent, "Set a habit", [
         ("name", "Habit name", ""),
         ("target_minutes", "Daily target (minutes)", ""),
+        ("importance_level", "Importance (1-5)", ""),
+        ("urgency_level", "Urgency (1-5)", ""),
         ("reminder", "Reminder note", ""),
         ("reminder_time", "Reminder time (HH:MM, optional)", ""),
     ], existing)

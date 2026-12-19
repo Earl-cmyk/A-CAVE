@@ -1,0 +1,10 @@
+date,application_name,usage_duration,access_frequency,day_of_week,previous_usage,previous_frequency,importance_level,urgency_level,usage_limit_minutes,habit_name,habit_target,actual_activity,time_of_access,sleep_start,sleep_end
+2026-12-19,Code,10.841418,,5,0,0,,,,,,0,23:24:27,,
+2026-12-19,Google Chrome,22,1,5,30,3,3,2,,,,21,14:00,23:00,07:00
+2026-12-19,Google Classroom,90,6,5,221,11,5,4,,,,113,09:15,23:00,07:00
+2026-12-19,Messenger,80,18,5,199,31,2,3,,,,39,12:00,23:00,07:00
+2026-12-19,Other apps,15,7,5,9,15,2,1,,,,8,15:30,00:30,08:00
+2026-12-19,Spotify,46,7,5,104,19,3,1,,,,50,16:30,23:00,07:00
+2026-12-19,TikTok,515,31,5,778,31,1,1,,,,55,18:45,23:00,07:00
+2026-12-19,X,91,9,5,160,12,2,2,,,,25,08:40,00:30,08:00
+2026-12-19,YouTube,45,2,5,268,21,2,1,,,,27,21:30,23:00,07:00

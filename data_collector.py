@@ -29,7 +29,7 @@ _ALIASES = {
     "usage_duration": ("usage_duration", "duration_minutes", "minutes_used", "duration", "total_time"),
     "duration_seconds": ("duration_seconds", "usage_seconds", "seconds_used"),
     "access_frequency": ("access_frequency", "launches", "number_of_launches", "opens", "launch_count"),
-    "date": ("date", "usage_date", "day"),
+    "date": ("date", "usage_date", "day", "lv_date"),
     "time_of_access": ("time_of_access", "access_time", "start_time", "session_start"),
     "source_timestamp": ("source_timestamp", "timestamp", "datetime", "date_time", "session_timestamp"),
     "importance_level": ("importance_level", "importance"),

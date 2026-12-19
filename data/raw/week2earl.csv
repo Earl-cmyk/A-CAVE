@@ -1,0 +1,29 @@
+ lv date,application_name,usage_duration,access_frequency,time_of_access,day_of_usage,habit_target,actual_activity,importance_level,urgency_level,sleep_start,sleep_end
+2026-12-13,Google Classroom,88,6,09:30,Sunday,60,58,5,4,23:00,07:00
+2026-12-13,TikTok,112,11,21:20,Sunday,30,10,1,1,23:00,07:00
+2026-12-13,Messenger,31,9,19:00,Sunday,15,12,2,4,23:00,07:00
+2026-12-13,Spotify,37,6,17:10,Sunday,30,29,3,1,23:00,07:00
+2026-12-14,Google Classroom,94,7,10:10,Monday,60,60,5,4,23:00,07:00
+2026-12-14,TikTok,125,13,22:05,Monday,30,7,1,1,23:00,07:00
+2026-12-14,Messenger,36,11,20:30,Monday,15,14,2,4,23:00,07:00
+2026-12-14,Spotify,46,8,18:25,Monday,30,24,3,1,23:00,07:00
+2026-12-15,Google Classroom,77,5,13:10,Tuesday,60,56,5,4,23:00,07:00
+2026-12-15,TikTok,93,9,20:35,Tuesday,30,16,1,1,23:00,07:00
+2026-12-15,Messenger,27,8,18:50,Tuesday,15,15,2,4,23:00,07:00
+2026-12-15,Spotify,34,5,16:55,Tuesday,30,27,3,1,23:00,07:00
+2026-12-16,Google Classroom,99,8,09:50,Wednesday,60,59,5,4,23:00,07:00
+2026-12-16,TikTok,118,12,21:40,Wednesday,30,9,1,1,23:00,07:00
+2026-12-16,Messenger,40,13,21:15,Wednesday,15,10,2,4,23:00,07:00
+2026-12-16,Spotify,43,8,18:35,Wednesday,30,30,3,1,23:00,07:00
+2026-12-17,Google Classroom,81,6,11:20,Thursday,60,60,5,4,23:00,07:00
+2026-12-17,TikTok,132,14,22:30,Thursday,30,6,1,1,23:00,07:00
+2026-12-17,Messenger,34,10,20:55,Thursday,15,13,2,4,23:00,07:00
+2026-12-17,Spotify,49,9,19:10,Thursday,30,23,3,1,23:00,07:00
+2026-12-18,Google Classroom,92,7,10:40,Friday,60,57,5,4,23:00,07:00
+2026-12-18,TikTok,115,11,21:55,Friday,30,12,1,1,23:00,07:00
+2026-12-18,Messenger,43,14,22:20,Friday,15,9,2,4,23:00,07:00
+2026-12-18,Spotify,41,7,18:05,Friday,30,30,3,1,23:00,07:00
+2026-12-19,Google Classroom,70,5,12:15,Saturday,60,53,5,4,23:00,07:00
+2026-12-19,TikTok,107,10,20:40,Saturday,30,11,1,1,23:00,07:00
+2026-12-19,Messenger,30,9,18:05,Saturday,15,15,2,4,23:00,07:00
+2026-12-19,Spotify,36,6,16:30,Saturday,30,26,3,1,23:00,07:00

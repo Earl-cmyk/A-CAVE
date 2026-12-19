@@ -117,6 +117,8 @@ class WindowsForegroundTracker:
         self._thread = None
         self.error = None
         self.saved_segments = 0
+        self._current_application = None
+        self._current_since = None
 
     @property
     def is_running(self):
@@ -126,6 +128,14 @@ class WindowsForegroundTracker:
     def is_paused(self):
         with self._state_lock:
             return self._paused
+
+    def active_application_snapshot(self):
+        with self._state_lock:
+            if not self._current_application or self._current_since is None:
+                return None, 0.0
+            return self._current_application, max(
+                0.0, time.monotonic() - self._current_since,
+            )
 
     def start(self):
         if self.is_running:
@@ -170,6 +180,11 @@ class WindowsForegroundTracker:
                     paused = self._paused
                 app_name = None if paused else self._foreground_reader()
                 idle = True if paused else self._idle_reader()
+                visible_app = app_name if app_name and not idle else None
+                with self._state_lock:
+                    if visible_app != self._current_application:
+                        self._current_application = visible_app
+                        self._current_since = sample_time if visible_app else None
 
                 if active_app is not None:
                     elapsed = min(
@@ -203,10 +218,16 @@ class WindowsForegroundTracker:
                 self._save_segment(
                     active_app, segment_start, accumulated_seconds + elapsed,
                 )
+            with self._state_lock:
+                self._current_application = None
+                self._current_since = None
         except (OSError, RuntimeError, ValueError, csv.Error) as error:
             self.error = str(error)
             _LOGGER.exception("Foreground tracking stopped after an error.")
             self._stop_event.set()
+            with self._state_lock:
+                self._current_application = None
+                self._current_since = None
 
     def _save_segment(self, app_name, start, duration_seconds):
         if duration_seconds < 1:

@@ -2,7 +2,7 @@
 
 import csv
 from collections import defaultdict
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from data_collector import HABIT_ACTIVITY_FIELDS, HABIT_ACTIVITY_FILE, RAW_DATA_LOCK, ROOT
@@ -10,6 +10,7 @@ from data_cleaner import CLEAN_FILE, normalize_application_name
 
 
 DAILY_FILE = ROOT / "data" / "processed" / "daily_usage.csv"
+DAILY_EXPORT_DIR = ROOT / "data" / "processed" / "daily_exports"
 HABIT_ACTIVITY_PROCESSED_FILE = ROOT / "data" / "processed" / "habit_activities.csv"
 DAILY_FIELDS = [
     "date", "application_name", "usage_duration", "access_frequency",
@@ -84,6 +85,36 @@ def write_daily_usage(records, destination=DAILY_FILE):
         writer.writeheader()
         writer.writerows(daily)
     return daily
+
+
+def recent_daily_usage(records, today=None, days=14):
+    current_day = today or date.today()
+    if isinstance(current_day, str):
+        current_day = datetime.strptime(current_day, "%Y-%m-%d").date()
+    cutoff = (current_day - timedelta(days=days - 1)).isoformat()
+    end = current_day.isoformat()
+    return [row for row in records if cutoff <= row["date"] <= end]
+
+
+def write_recent_daily_exports(records, destination=DAILY_EXPORT_DIR, today=None, days=14):
+    """Write observed daily rows only; never create records for empty days."""
+    recent = recent_daily_usage(records, today=today, days=days)
+    grouped = defaultdict(list)
+    for row in recent:
+        grouped[row["date"]].append(row)
+
+    folder = Path(destination)
+    folder.mkdir(parents=True, exist_ok=True)
+    for day, rows in grouped.items():
+        target = folder / f"screen_time_{day}.csv"
+        with target.open("w", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(file, fieldnames=DAILY_FIELDS)
+            writer.writeheader()
+            writer.writerows(rows)
+    return sorted(
+        (folder / f"screen_time_{day}.csv" for day in grouped),
+        reverse=True,
+    )
 
 
 def regression_features(record):

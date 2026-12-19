@@ -14,8 +14,9 @@ from data_collector import (
     collect_recent_usage, import_usage_csv,
 )
 from data_wrangler import (
-    DAILY_FILE, DAILY_FIELDS, habit_time_suggestion, load_habit_activities,
-    write_daily_usage, write_habit_activities,
+    DAILY_EXPORT_DIR, DAILY_FILE, DAILY_FIELDS, habit_time_suggestion,
+    load_habit_activities, recent_daily_usage, write_daily_usage,
+    write_habit_activities, write_recent_daily_exports,
 )
 from gui.main_window import DesktopAssistant
 from models import train_decision_tree, train_linear_regression
@@ -42,6 +43,8 @@ class ACaveService:
             encoding="utf-8",
         )
         self.daily_records = []
+        self.model_training_records = []
+        self.daily_export_files = []
         self.raw_records = []
         self.ratings = {}
         self.habits = []
@@ -81,14 +84,23 @@ class ACaveService:
             row["urgency_level"] = row["urgency_level"] or profile.get("urgency_level", "")
             row["usage_limit_minutes"] = profile.get("usage_limit_minutes", "")
         self._write_daily_processed()
-        self.regression_model, self.regression_metrics = train_linear_regression(self.daily_records)
-        self.tree_model, self.tree_metrics = train_decision_tree(self.daily_records)
+        today = datetime.now().date()
+        self.model_training_records = recent_daily_usage(self.daily_records, today=today)
+        self.daily_export_files = write_recent_daily_exports(
+            self.daily_records, destination=DAILY_EXPORT_DIR, today=today,
+        )
+        self.regression_model, self.regression_metrics = train_linear_regression(
+            self.model_training_records
+        )
+        self.tree_model, self.tree_metrics = train_decision_tree(
+            self.model_training_records
+        )
         logging.info(
             "Data refreshed: %d cleaned records, %d daily app records, %d invalid skipped, "
-            "%d demo rows excluded; "
+            "%d demo rows excluded, %d observed-day CSV exports; "
             "missing fields=%s",
             report["kept"], len(self.daily_records), report["skipped"],
-            report["demo_excluded"], report["missing_fields"],
+            report["demo_excluded"], len(self.daily_export_files), report["missing_fields"],
         )
         self._update_collection_notice()
 
@@ -212,6 +224,12 @@ class ACaveService:
         habits.append({
             "name": name,
             "target_minutes": target,
+            "importance_level": self._rating(
+                values.get("importance_level"), "Habit importance"
+            ),
+            "urgency_level": self._rating(
+                values.get("urgency_level"), "Habit urgency"
+            ),
             "reminder": values.get("reminder", "").strip(),
             "reminder_time": self._optional_time(values.get("reminder_time"), "Reminder time"),
         })

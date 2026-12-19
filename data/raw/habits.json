@@ -1,7 +1,8 @@
 [
   {
-    "name": "Learn Korean",
-    "target_minutes": "30",
-    "reminder": "HEY! PRACTICE YOUR KOREAN"
+    "name": "korean",
+    "target_minutes": "60",
+    "reminder": "Practice as korean",
+    "reminder_time": ""
   }
 ]

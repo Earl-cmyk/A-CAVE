@@ -12,3 +12,57 @@
 2026-12-07 12:52:30,961 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
 2026-12-07 12:53:31,773 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
 2026-12-07 12:54:32,161 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-09 09:57:15,753 INFO Collection check at 2026-12-09T09:57:15
+2026-12-09 09:57:15,756 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-09 09:57:26,342 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:16:03,789 INFO Collection started from CSV export: data\raw\week1earl.csv
+2026-12-19 23:16:03,796 INFO Unavailable source fields: habit_name
+2026-12-19 23:16:03,855 INFO Collection succeeded: 28 rows appended; 28 fall within the last 14 days; 0 rejected.
+2026-12-19 23:16:03,856 INFO Collection started from CSV export: data\raw\week2earl.csv
+2026-12-19 23:16:03,859 INFO Unavailable source fields: habit_name
+2026-12-19 23:16:03,942 INFO Collection succeeded: 28 rows appended; 28 fall within the last 14 days; 0 rejected.
+2026-12-19 23:16:06,864 INFO Collection check at 2026-12-19T23:16:06
+2026-12-19 23:16:06,865 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:19:34,133 INFO Collection started from CSV export: data\raw\aaronweek1.csv
+2026-12-19 23:19:34,136 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:34,258 INFO Collection succeeded: 35 rows appended; 35 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:34,268 INFO Collection started from CSV export: data\raw\aaronweek2.csv
+2026-12-19 23:19:34,269 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:34,987 INFO Collection succeeded: 34 rows appended; 34 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,005 INFO Collection started from CSV export: data\raw\week1althea.csv
+2026-12-19 23:19:35,007 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:35,085 INFO Collection succeeded: 30 rows appended; 25 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,088 INFO Collection started from CSV export: data\raw\week1clark.csv
+2026-12-19 23:19:35,090 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:35,218 INFO Collection succeeded: 100 rows appended; 84 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,222 INFO Collection started from CSV export: data\raw\week1vince.csv
+2026-12-19 23:19:35,224 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:35,465 INFO Collection succeeded: 42 rows appended; 42 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,468 INFO Collection started from CSV export: data\raw\week2althea.csv
+2026-12-19 23:19:35,470 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:35,746 INFO Collection succeeded: 29 rows appended; 29 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,749 INFO Collection started from CSV export: data\raw\week2clark.csv
+2026-12-19 23:19:35,752 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:35,933 INFO Collection succeeded: 100 rows appended; 100 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:35,938 INFO Collection started from CSV export: data\raw\week2vince.csv
+2026-12-19 23:19:35,942 INFO Unavailable source fields: habit_name
+2026-12-19 23:19:36,065 INFO Collection succeeded: 42 rows appended; 42 fall within the last 14 days; 0 rejected.
+2026-12-19 23:19:36,784 INFO Collection check at 2026-12-19T23:19:36
+2026-12-19 23:19:36,784 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:22:50,049 INFO Collection check at 2026-12-19T23:22:50
+2026-12-19 23:22:50,050 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:25:28,752 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:25:43,888 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:45:54,078 INFO Collection check at 2026-12-19T23:45:54
+2026-12-19 23:45:54,092 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:46:40,745 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:48:22,374 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:49:24,660 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:50:25,458 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:51:26,143 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:52:26,887 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:53:27,408 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:54:30,918 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:55:32,383 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:56:09,533 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:57:02,016 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.

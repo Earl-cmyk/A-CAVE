@@ -42,3 +42,79 @@
 2026-12-07 12:54:17,858 INFO Data refreshed: 3 cleaned records, 3 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 3, 'time_of_access': 0, 'importance_level': 3, 'urgency_level': 3}
 2026-12-07 12:54:32,161 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
 2026-12-07 12:54:32,161 INFO Foreground usage checkpoint saved; total segments=4.
+2026-12-09 09:57:15,753 INFO Collection check at 2026-12-09T09:57:15
+2026-12-09 09:57:15,756 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-09 09:57:16,471 INFO Data refreshed: 4 cleaned records, 3 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 4, 'time_of_access': 0, 'importance_level': 4, 'urgency_level': 4}
+2026-12-09 09:57:21,303 INFO Foreground tracker started; idle cutoff is 120 seconds.
+2026-12-09 09:57:21,467 INFO Data refreshed: 4 cleaned records, 3 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 4, 'time_of_access': 0, 'importance_level': 4, 'urgency_level': 4}
+2026-12-09 09:57:26,342 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-09 09:57:26,343 INFO Foreground usage checkpoint saved; total segments=1.
+2026-12-09 09:57:57,371 INFO Data refreshed: 5 cleaned records, 4 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 5, 'time_of_access': 0, 'importance_level': 5, 'urgency_level': 5}
+2026-12-09 09:58:21,581 INFO Data refreshed: 5 cleaned records, 4 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 5, 'time_of_access': 0, 'importance_level': 5, 'urgency_level': 5}
+2026-12-09 09:58:31,611 INFO Data refreshed: 5 cleaned records, 4 daily app records, 0 invalid skipped, 36 demo rows excluded; missing fields={'access_frequency': 5, 'time_of_access': 0, 'importance_level': 5, 'urgency_level': 5}
+2026-12-19 23:16:06,864 INFO Collection check at 2026-12-19T23:16:06
+2026-12-19 23:16:06,865 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:16:43,644 INFO Data refreshed: 56 cleaned records, 56 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-19 23:19:36,784 INFO Collection check at 2026-12-19T23:19:36
+2026-12-19 23:19:36,784 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:19:50,701 INFO Data refreshed: 468 cleaned records, 283 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-19 23:22:50,049 INFO Collection check at 2026-12-19T23:22:50
+2026-12-19 23:22:50,050 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:24:20,435 INFO Data refreshed: 468 cleaned records, 283 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-19 23:24:27,953 INFO Foreground tracker started; idle cutoff is 120 seconds.
+2026-12-19 23:24:29,755 INFO Data refreshed: 468 cleaned records, 283 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 0, 'time_of_access': 0, 'importance_level': 0, 'urgency_level': 0}
+2026-12-19 23:25:28,752 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:25:28,762 INFO Foreground usage checkpoint saved; total segments=1.
+2026-12-19 23:25:33,884 INFO Data refreshed: 469 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 1, 'time_of_access': 0, 'importance_level': 1, 'urgency_level': 1}
+2026-12-19 23:25:43,888 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:25:43,889 INFO Foreground usage checkpoint saved; total segments=2.
+2026-12-19 23:26:08,996 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:26:37,150 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:26:59,688 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:27:15,134 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:27:39,280 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:28:41,303 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:03,169 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:13,744 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:18,029 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:20,087 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:22,117 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:26,372 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:32,060 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:29:43,432 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:30:00,641 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:45:54,078 INFO Collection check at 2026-12-19T23:45:54
+2026-12-19 23:45:54,092 WARNING Native collection unavailable: Windows does not provide a supported consumer API for historical per-application foreground screen time. Windows Activity History is not a per-app duration report. A-CAVE can record foreground use from startup or import an exported CSV; it cannot backfill yesterday.
+2026-12-19 23:46:35,046 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:46:35,734 INFO Foreground tracker started; idle cutoff is 120 seconds.
+2026-12-19 23:46:36,563 INFO Data refreshed: 470 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 2, 'time_of_access': 0, 'importance_level': 2, 'urgency_level': 2}
+2026-12-19 23:46:40,745 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:46:40,747 INFO Foreground usage checkpoint saved; total segments=1.
+2026-12-19 23:47:53,314 INFO Data refreshed: 471 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 3, 'time_of_access': 0, 'importance_level': 3, 'urgency_level': 3}
+2026-12-19 23:48:22,374 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:48:22,383 INFO Foreground usage checkpoint saved; total segments=2.
+2026-12-19 23:49:15,752 INFO Data refreshed: 472 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 4, 'time_of_access': 0, 'importance_level': 4, 'urgency_level': 4}
+2026-12-19 23:49:24,660 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:49:24,663 INFO Foreground usage checkpoint saved; total segments=3.
+2026-12-19 23:50:25,458 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:50:25,476 INFO Foreground usage checkpoint saved; total segments=4.
+2026-12-19 23:50:51,411 INFO Data refreshed: 473 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 5, 'time_of_access': 0, 'importance_level': 5, 'urgency_level': 5}
+2026-12-19 23:51:26,143 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:51:26,144 INFO Foreground usage checkpoint saved; total segments=5.
+2026-12-19 23:51:58,184 INFO Data refreshed: 475 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 7, 'time_of_access': 0, 'importance_level': 7, 'urgency_level': 7}
+2026-12-19 23:52:26,887 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:52:26,895 INFO Foreground usage checkpoint saved; total segments=6.
+2026-12-19 23:53:05,930 INFO Data refreshed: 476 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 8, 'time_of_access': 0, 'importance_level': 8, 'urgency_level': 8}
+2026-12-19 23:53:27,408 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:53:27,408 INFO Foreground usage checkpoint saved; total segments=7.
+2026-12-19 23:54:30,918 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:54:30,937 INFO Foreground usage checkpoint saved; total segments=8.
+2026-12-19 23:54:46,220 INFO Data refreshed: 477 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 9, 'time_of_access': 0, 'importance_level': 9, 'urgency_level': 9}
+2026-12-19 23:55:32,383 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:55:32,383 INFO Foreground usage checkpoint saved; total segments=9.
+2026-12-19 23:56:06,014 INFO Data refreshed: 479 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 11, 'time_of_access': 0, 'importance_level': 11, 'urgency_level': 11}
+2026-12-19 23:56:09,533 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:56:09,636 INFO Foreground usage checkpoint saved; total segments=10.
+2026-12-19 23:57:02,016 INFO Collection succeeded: 1 windows_foreground_monitor observation appended.
+2026-12-19 23:57:02,050 INFO Foreground usage checkpoint saved; total segments=11.
+2026-12-19 23:57:05,059 INFO Data refreshed: 481 cleaned records, 284 daily app records, 0 invalid skipped, 0 demo rows excluded, 14 observed-day CSV exports; missing fields={'access_frequency': 13, 'time_of_access': 0, 'importance_level': 13, 'urgency_level': 13}

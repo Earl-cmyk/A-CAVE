@@ -1,4 +1,482 @@
 date,application_name,usage_duration,access_frequency,time_of_access,source_timestamp,importance_level,urgency_level,habit_name,habit_target,actual_activity,sleep_start,sleep_end,source
-2026-12-07,chrome,1.0138,,12:52:30,2026-12-07T12:52:30+08:00,,,,,,,,windows_foreground_monitor
-2026-12-07,Code,0.083583,,12:51:15,2026-12-07T12:51:15+08:00,,,,,,,,windows_foreground_monitor
-2026-12-07,SnippingTool,0.166667,,12:52:20,2026-12-07T12:52:20+08:00,,,,,,,,windows_foreground_monitor
+2026-12-05,Block Blast!,16,2,14:00,2026-12-05 14:00,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Bluesky,4,2,20:00,2026-12-05 20:00,2,1,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Camera,12,1,13:30,2026-12-05 13:30,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Chrome,94,3,08:00,2026-12-05 08:00,3,2,,35,35,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Clock,20,1,06:00,2026-12-05 06:00,2,2,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Discord,23,1,21:00,2026-12-05 21:00,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Facebook,20,1,21:30,2026-12-05 21:30,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Google Classroom,141,11,10:00,2026-12-05 10:00,5,4,,60,59,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-05,Grab,4,1,12:30,2026-12-05 12:30,3,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Messenger,66,12,17:45,2026-12-05 17:45,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-05,Messenger,35,1,21:30,2026-12-05 21:30,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Mutants,4,1,22:30,2026-12-05 22:30,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Notes,8,1,09:00,2026-12-05 09:00,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Photos,23,2,16:30,2026-12-05 16:30,2,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Play Store,8,1,18:00,2026-12-05 18:00,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,Spotify,53,5,18:30,2026-12-05 18:30,3,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-05,Teams,8,2,16:30,2026-12-05 16:30,4,4,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,TikTok,50,8,20:30,2026-12-05 20:30,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-05,YouTube,158,8,19:45,2026-12-05 19:45,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-05,YouTube,75,3,20:30,2026-12-05 20:30,2,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-05,YT Music,39,3,18:00,2026-12-05 18:00,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Block Blast!,13,1,17:15,2026-12-06 17:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Camera,10,1,16:45,2026-12-06 16:45,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Chrome,15,10,14:20,2026-12-06 14:20,4,3,,25,23,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-06,Chrome,79,3,12:15,2026-12-06 12:15,3,2,,35,33,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Clock,16,2,07:15,2026-12-06 07:15,2,2,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Discord,20,1,22:15,2026-12-06 22:15,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Facebook,16,2,12:45,2026-12-06 12:45,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Google Chrome,17,2,16:30,2026-12-06 16:30,3,2,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,Google Classroom,75,5,09:15,2026-12-06 09:15,5,4,,60,55,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-06,Google Classroom,94,5,13:00,2026-12-06 13:00,5,4,,60,46,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-06,Google Classroom,7,2,10:15,2026-12-06 10:15,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,Messenger,28,8,18:30,2026-12-06 18:30,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-06,Messenger,63,12,21:30,2026-12-06 21:30,3,4,,20,19,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-06,Messenger,41,8,21:30,2026-12-06 21:30,2,4,,15,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-06,Messenger,30,2,11:45,2026-12-06 11:45,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Messenger,13,1,21:45,2026-12-06 21:45,2,3,,15,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,Mutants,3,1,18:15,2026-12-06 18:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Notes,7,1,09:45,2026-12-06 09:45,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Photos,20,1,18:45,2026-12-06 18:45,2,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Play Store,7,2,20:15,2026-12-06 20:15,2,1,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,Spotify,35,6,16:40,2026-12-06 16:40,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-06,Spotify,45,9,20:00,2026-12-06 20:00,3,1,,30,22,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-06,Spotify,11,1,07:00,2026-12-06 07:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,TikTok,95,9,21:10,2026-12-06 21:10,1,1,,30,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-06,TikTok,614,16,20:30,2026-12-06 20:30,1,1,,60,37,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-06,TikTok,24,1,22:15,2026-12-06 22:15,1,1,,20,17,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,X,187,15,17:20,2026-12-06 17:20,2,2,,30,29,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-06,YouTube,21,6,19:30,2026-12-06 19:30,2,1,,30,28,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-06,YouTube,127,5,20:15,2026-12-06 20:15,2,1,,30,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-06,YouTube,63,4,21:45,2026-12-06 21:45,2,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-06,YouTube,37,1,20:00,2026-12-06 20:00,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-06,YT Music,33,1,20:15,2026-12-06 20:15,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Block Blast!,20,1,20:30,2026-12-07 20:30,1,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Bluesky,5,2,20:30,2026-12-07 20:30,2,1,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Chrome,119,6,15:30,2026-12-07 15:30,3,2,,35,31,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Clock,25,1,22:30,2026-12-07 22:30,2,2,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Discord,30,2,17:30,2026-12-07 17:30,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Facebook,25,1,18:00,2026-12-07 18:00,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Google Chrome,14,1,14:00,2026-12-07 14:00,3,2,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,Google Classroom,82,6,10:00,2026-12-07 10:00,5,4,,60,58,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-07,Google Classroom,187,3,14:00,2026-12-07 14:00,5,4,,60,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-07,Google Classroom,5,1,14:45,2026-12-07 14:45,5,4,,60,54,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,Grab,5,1,12:00,2026-12-07 12:00,3,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Messenger,32,10,20:15,2026-12-07 20:15,2,4,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-07,Messenger,51,9,22:15,2026-12-07 22:15,3,4,,20,15,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-07,Messenger,96,9,22:00,2026-12-07 22:00,2,4,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-07,Messenger,45,4,15:00,2026-12-07 15:00,2,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Messenger,11,1,12:15,2026-12-07 12:15,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,Mobile Legends,32,7,18:00,2026-12-07 18:00,2,2,,45,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-07,Notes,10,1,09:30,2026-12-07 09:30,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Other apps,7,9,19:00,2026-12-07 19:00,2,1,,15,15,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-07,Photos,30,1,20:00,2026-12-07 20:00,2,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,Spotify,42,7,18:00,2026-12-07 18:00,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-07,Spotify,71,6,07:30,2026-12-07 07:30,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-07,Spotify,8,2,17:30,2026-12-07 17:30,3,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,Teams,10,2,16:00,2026-12-07 16:00,4,4,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,TikTok,110,11,22:00,2026-12-07 22:00,1,1,,30,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-07,TikTok,634,10,21:45,2026-12-07 21:45,1,1,,60,38,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-07,TikTok,19,2,18:45,2026-12-07 18:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,X,160,6,21:10,2026-12-07 21:10,2,2,,30,14,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-07,YouTube,23,9,20:45,2026-12-07 20:45,2,1,,30,20,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-07,YouTube,214,8,22:10,2026-12-07 22:10,2,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-07,YouTube,95,3,22:00,2026-12-07 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-07,YouTube,24,1,21:30,2026-12-07 21:30,2,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-07,YT Music,50,2,07:30,2026-12-07 07:30,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Block Blast!,23,2,22:45,2026-12-08 22:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Bluesky,6,2,17:45,2026-12-08 17:45,2,1,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Camera,17,1,10:15,2026-12-08 10:15,2,1,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Chrome,14,3,09:30,2026-12-08 09:30,4,3,,25,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-08,Chrome,58,3,14:45,2026-12-08 14:45,4,3,,25,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-08,Chrome,137,4,19:45,2026-12-08 19:45,3,2,,35,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Clock,29,2,23:45,2026-12-08 23:45,2,2,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Discord,34,1,19:45,2026-12-08 19:45,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Facebook,28,1,20:15,2026-12-08 20:15,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Google Chrome,55,3,09:30,2026-12-08 09:30,3,2,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,Google Classroom,68,4,13:30,2026-12-08 13:30,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-08,Google Classroom,102,8,16:20,2026-12-08 16:20,5,4,,60,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-08,Google Classroom,48,4,10:45,2026-12-08 10:45,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,Grab,6,1,07:15,2026-12-08 07:15,3,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Messenger,24,7,19:10,2026-12-08 19:10,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-08,Messenger,58,4,08:15,2026-12-08 08:15,3,4,,20,11,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-08,Messenger,80,3,08:30,2026-12-08 08:30,2,4,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-08,Messenger,51,2,19:15,2026-12-08 19:15,2,3,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Messenger,34,2,20:00,2026-12-08 20:00,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,Mutants,6,1,21:15,2026-12-08 21:15,1,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Notes,11,1,20:45,2026-12-08 20:45,3,2,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Photos,34,2,13:15,2026-12-08 13:15,2,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Play Store,11,1,14:45,2026-12-08 14:45,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,Spotify,31,5,17:25,2026-12-08 17:25,3,1,,30,22,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-08,Spotify,48,4,15:10,2026-12-08 15:10,3,1,,30,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-08,Spotify,24,2,19:15,2026-12-08 19:15,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,Teams,11,2,14:15,2026-12-08 14:15,4,4,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,TikTok,88,8,20:45,2026-12-08 20:45,1,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-08,TikTok,588,13,22:20,2026-12-08 22:20,1,1,,60,48,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-08,TikTok,76,3,20:15,2026-12-08 20:15,1,1,,20,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,X,136,2,23:00,2026-12-08 23:00,2,2,,30,20,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-08,YouTube,24,8,22:00,2026-12-08 22:00,2,1,,30,18,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-08,YouTube,138,4,21:00,2026-12-08 21:00,2,1,,30,19,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-08,YouTube,108,4,18:15,2026-12-08 18:15,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-08,YouTube,106,7,22:00,2026-12-08 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-08,YT Music,57,3,16:45,2026-12-08 16:45,3,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Block Blast!,28,1,14:00,2026-12-09 14:00,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Camera,21,1,13:30,2026-12-09 13:30,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Chrome,166,7,08:00,2026-12-09 08:00,3,2,,35,35,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Clock,35,3,06:00,2026-12-09 06:00,2,2,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Discord,41,2,21:00,2026-12-09 21:00,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Facebook,35,2,21:30,2026-12-09 21:30,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Google Chrome,62,4,13:00,2026-12-09 13:00,3,2,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,Google Classroom,91,7,09:40,2026-12-09 09:40,5,4,,60,54,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-09,Google Classroom,75,8,09:00,2026-12-09 09:00,5,4,,60,52,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-09,Google Classroom,54,2,14:15,2026-12-09 14:15,5,4,,60,54,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,Messenger,35,11,20:40,2026-12-09 20:40,2,4,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-09,Messenger,63,4,12:00,2026-12-09 12:00,3,4,,20,9,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-09,Messenger,45,6,12:15,2026-12-09 12:15,2,4,,15,7,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-09,Messenger,62,4,21:30,2026-12-09 21:30,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Messenger,37,3,21:30,2026-12-09 21:30,2,3,,15,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,Mutants,7,1,15:00,2026-12-09 15:00,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Notes,14,1,20:30,2026-12-09 20:30,3,2,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Photos,41,1,16:30,2026-12-09 16:30,2,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Play Store,14,2,18:00,2026-12-09 18:00,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,Spotify,38,7,18:20,2026-12-09 18:20,3,1,,30,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-09,Spotify,35,8,17:00,2026-12-09 17:00,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-09,Spotify,29,3,07:45,2026-12-09 07:45,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,TikTok,102,10,21:30,2026-12-09 21:30,1,1,,30,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-09,TikTok,477,14,23:10,2026-12-09 23:10,1,1,,60,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-09,TikTok,95,5,21:45,2026-12-09 21:45,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,X,143,2,08:40,2026-12-09 08:40,2,2,,30,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-09,YouTube,17,2,19:30,2026-12-09 19:30,2,1,,30,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-09,YouTube,109,9,18:40,2026-12-09 18:40,2,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-09,YouTube,132,6,20:30,2026-12-09 20:30,2,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-09,YouTube,136,7,19:30,2026-12-09 19:30,2,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-09,YT Music,69,2,18:00,2026-12-09 18:00,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Block Blast!,28,1,17:15,2026-12-10 17:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Bluesky,7,1,22:15,2026-12-10 22:15,2,1,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Camera,21,2,16:45,2026-12-10 16:45,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Chrome,11,5,16:40,2026-12-10 16:40,4,3,,25,17,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,Chrome,167,8,12:15,2026-12-10 12:15,3,2,,35,33,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Clock,35,1,07:15,2026-12-10 07:15,2,2,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Discord,42,3,22:15,2026-12-10 22:15,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Facebook,35,1,12:45,2026-12-10 12:45,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Google Chrome,51,2,16:30,2026-12-10 16:30,3,2,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,Google Classroom,72,5,11:15,2026-12-10 11:15,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-10,Google Classroom,77,9,10:00,2026-12-10 10:00,5,4,,60,46,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-10,Google Classroom,39,2,15:45,2026-12-10 15:45,5,4,,60,51,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,Grab,7,1,18:45,2026-12-10 18:45,3,3,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Messenger,29,9,21:00,2026-12-10 21:00,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-10,Messenger,79,3,18:45,2026-12-10 18:45,3,4,,20,13,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,Messenger,41,12,17:45,2026-12-10 17:45,2,4,,15,7,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-10,Messenger,63,5,11:45,2026-12-10 11:45,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Messenger,30,3,12:00,2026-12-10 12:00,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,Mutants,7,2,15:45,2026-12-10 15:45,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Notes,14,2,13:15,2026-12-10 13:15,3,2,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Other apps,8,5,10:15,2026-12-10 10:15,2,1,,15,13,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,Photos,42,2,18:45,2026-12-10 18:45,2,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Play Store,14,1,20:15,2026-12-10 20:15,2,1,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,Spotify,45,8,19:00,2026-12-10 19:00,3,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-10,Spotify,18,1,17:15,2026-12-10 17:15,3,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,Teams,14,1,08:45,2026-12-10 08:45,4,4,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,TikTok,120,12,22:20,2026-12-10 22:20,1,1,,30,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-10,TikTok,776,19,18:10,2026-12-10 18:10,1,1,,60,50,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,TikTok,71,5,22:15,2026-12-10 22:15,1,1,,20,17,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,X,181,12,12:30,2026-12-10 12:30,2,2,,30,20,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,YouTube,25,13,20:45,2026-12-10 20:45,2,1,,30,30,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-10,YouTube,79,7,19:45,2026-12-10 19:45,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-10,YouTube,133,4,21:45,2026-12-10 21:45,2,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-10,YouTube,89,5,20:00,2026-12-10 20:00,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-10,YT Music,70,3,20:15,2026-12-10 20:15,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Block Blast!,15,2,20:30,2026-12-11 20:30,1,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Bluesky,4,1,20:30,2026-12-11 20:30,2,1,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Chrome,88,3,15:30,2026-12-11 15:30,3,2,,35,31,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Clock,19,1,22:30,2026-12-11 22:30,2,2,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Discord,22,1,17:30,2026-12-11 17:30,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Facebook,18,1,18:00,2026-12-11 18:00,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Google Chrome,33,2,14:00,2026-12-11 14:00,3,2,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,Google Classroom,86,6,10:30,2026-12-11 10:30,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-11,Google Classroom,101,11,13:00,2026-12-11 13:00,5,4,,60,41,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-11,Google Classroom,29,3,09:15,2026-12-11 09:15,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,Grab,4,2,12:00,2026-12-11 12:00,3,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Messenger,38,12,22:10,2026-12-11 22:10,2,4,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-11,Messenger,62,3,21:30,2026-12-11 21:30,3,4,,20,20,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-11,Messenger,74,10,21:30,2026-12-11 21:30,2,4,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-11,Messenger,33,1,15:00,2026-12-11 15:00,2,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Messenger,19,1,18:30,2026-12-11 18:30,2,3,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,Notes,7,1,09:30,2026-12-11 09:30,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Photos,22,2,20:00,2026-12-11 20:00,2,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,Spotify,40,7,18:15,2026-12-11 18:15,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-11,Spotify,45,10,20:00,2026-12-11 20:00,3,1,,30,17,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-11,Spotify,13,1,18:45,2026-12-11 18:45,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,Teams,7,1,16:00,2026-12-11 16:00,4,4,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,TikTok,105,10,21:45,2026-12-11 21:45,1,1,,30,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-11,TikTok,621,12,20:30,2026-12-11 20:30,1,1,,60,45,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-11,TikTok,42,1,18:45,2026-12-11 18:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,X,117,4,17:20,2026-12-11 17:20,2,2,,30,29,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-11,YouTube,20,8,22:00,2026-12-11 22:00,2,1,,30,26,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-11,YouTube,138,10,20:15,2026-12-11 20:15,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1althea.csv
+2026-12-11,YouTube,70,3,22:00,2026-12-11 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-11,YouTube,56,4,21:30,2026-12-11 21:30,2,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-11,YT Music,37,2,07:30,2026-12-11 07:30,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1clark.csv
+2026-12-12,Block Blast!,9,1,22:45,2026-12-12 22:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Camera,7,1,10:15,2026-12-12 10:15,2,1,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Chrome,18,13,14:20,2026-12-12 14:20,4,3,,25,17,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,Chrome,54,2,19:45,2026-12-12 19:45,3,2,,35,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Clock,11,2,23:45,2026-12-12 23:45,2,2,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Discord,13,1,19:45,2026-12-12 19:45,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Facebook,11,2,20:15,2026-12-12 20:15,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Google Chrome,71,5,09:30,2026-12-12 09:30,3,2,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,Google Classroom,63,4,12:00,2026-12-12 12:00,5,4,,60,52,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-12,Google Classroom,62,2,10:45,2026-12-12 10:45,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,Google Classroom,109,9,14:00,2026-12-12 14:00,5,4,,60,35,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-12,Messenger,26,8,17:35,2026-12-12 17:35,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-12,Messenger,86,12,22:15,2026-12-12 22:15,3,4,,20,11,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,Messenger,40,3,20:00,2026-12-12 20:00,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,Messenger,53,10,22:00,2026-12-12 22:00,2,4,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-12,Messenger,20,1,19:15,2026-12-12 19:15,2,3,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Mutants,2,1,22:45,2026-12-12 22:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Notes,5,1,17:15,2026-12-12 17:15,3,2,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Other apps,11,9,19:00,2026-12-12 19:00,2,1,,15,13,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,Photos,13,1,13:15,2026-12-12 13:15,2,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Play Store,5,2,14:45,2026-12-12 14:45,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,Spotify,33,6,15:45,2026-12-12 15:45,3,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-12,Spotify,31,4,19:15,2026-12-12 19:15,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,Spotify,38,5,07:30,2026-12-12 07:30,3,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-12,TikTok,98,9,20:50,2026-12-12 20:50,1,1,,30,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1earl.csv
+2026-12-12,TikTok,865,12,21:45,2026-12-12 21:45,1,1,,60,49,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,TikTok,97,5,20:15,2026-12-12 20:15,1,1,,20,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,X,198,5,21:10,2026-12-12 21:10,2,2,,30,15,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,YouTube,39,8,19:30,2026-12-12 19:30,2,1,,30,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek1.csv
+2026-12-12,YouTube,141,7,22:00,2026-12-12 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week1vince.csv
+2026-12-12,YouTube,105,5,22:10,2026-12-12 22:10,2,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-12,YouTube,42,3,18:15,2026-12-12 18:15,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-12,YT Music,22,1,16:45,2026-12-12 16:45,3,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Block Blast!,12,1,14:00,2026-12-13 14:00,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Bluesky,3,1,20:00,2026-12-13 20:00,2,1,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Camera,9,2,13:30,2026-12-13 13:30,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Chrome,16,9,16:40,2026-12-13 16:40,4,3,,25,24,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,Chrome,73,4,08:00,2026-12-13 08:00,3,2,,35,35,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Clock,15,1,06:00,2026-12-13 06:00,2,2,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Discord,18,2,21:00,2026-12-13 21:00,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Facebook,15,1,21:30,2026-12-13 21:30,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Google Chrome,55,2,13:00,2026-12-13 13:00,3,2,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,Google Classroom,88,6,09:30,2026-12-13 09:30,5,4,,60,58,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-13,Google Classroom,86,4,16:20,2026-12-13 16:20,5,4,,60,53,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-13,Google Classroom,21,1,09:45,2026-12-13 09:45,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,Grab,3,1,12:30,2026-12-13 12:30,3,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Messenger,31,9,19:00,2026-12-13 19:00,2,4,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-13,Messenger,59,11,08:15,2026-12-13 08:15,3,4,,20,17,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,Messenger,75,4,08:30,2026-12-13 08:30,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-13,Messenger,27,3,21:30,2026-12-13 21:30,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Messenger,41,3,20:15,2026-12-13 20:15,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,Mutants,3,2,22:30,2026-12-13 22:30,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Notes,6,2,09:00,2026-12-13 09:00,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Other apps,11,9,10:15,2026-12-13 10:15,2,1,,15,14,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,Photos,18,1,16:30,2026-12-13 16:30,2,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Play Store,6,1,18:00,2026-12-13 18:00,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,Spotify,37,6,17:10,2026-12-13 17:10,3,1,,30,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-13,Spotify,53,10,15:10,2026-12-13 15:10,3,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-13,Spotify,35,4,19:30,2026-12-13 19:30,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,Teams,6,1,16:30,2026-12-13 16:30,4,4,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,TikTok,112,11,21:20,2026-12-13 21:20,1,1,,30,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-13,TikTok,649,7,22:20,2026-12-13 22:20,1,1,,60,48,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,TikTok,76,5,21:45,2026-12-13 21:45,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,X,130,8,23:00,2026-12-13 23:00,2,2,,30,14,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,YouTube,25,3,20:45,2026-12-13 20:45,2,1,,30,27,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-13,YouTube,145,11,21:00,2026-12-13 21:00,2,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-13,YouTube,58,1,20:30,2026-12-13 20:30,2,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-13,YouTube,117,6,19:30,2026-12-13 19:30,2,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-13,YT Music,31,1,18:00,2026-12-13 18:00,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Block Blast!,6,2,17:15,2026-12-14 17:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Bluesky,1,2,22:15,2026-12-14 22:15,2,1,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Camera,4,1,16:45,2026-12-14 16:45,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Chrome,35,1,12:15,2026-12-14 12:15,3,2,,35,33,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Clock,7,1,07:15,2026-12-14 07:15,2,2,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Discord,9,1,22:15,2026-12-14 22:15,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Facebook,7,1,12:45,2026-12-14 12:45,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Google Chrome,86,5,16:30,2026-12-14 16:30,3,2,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,Google Classroom,94,7,10:10,2026-12-14 10:10,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-14,Google Classroom,57,7,09:00,2026-12-14 09:00,5,4,,60,59,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-14,Google Classroom,31,2,10:15,2026-12-14 10:15,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,Grab,2,1,18:45,2026-12-14 18:45,3,3,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Messenger,36,11,20:30,2026-12-14 20:30,2,4,,15,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-14,Messenger,92,8,12:00,2026-12-14 12:00,3,4,,20,20,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-14,Messenger,48,9,12:15,2026-12-14 12:15,2,4,,15,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-14,Messenger,13,1,11:45,2026-12-14 11:45,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Messenger,66,7,21:45,2026-12-14 21:45,2,3,,15,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,Mutants,1,1,15:45,2026-12-14 15:45,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Notes,3,1,13:15,2026-12-14 13:15,3,2,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Photos,9,2,18:45,2026-12-14 18:45,2,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Play Store,3,1,20:15,2026-12-14 20:15,2,1,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,Spotify,46,8,18:25,2026-12-14 18:25,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-14,Spotify,51,3,07:00,2026-12-14 07:00,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,Teams,3,2,08:45,2026-12-14 08:45,4,4,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,TikTok,125,13,22:05,2026-12-14 22:05,1,1,,30,7,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-14,TikTok,690,7,23:10,2026-12-14 23:10,1,1,,60,47,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-14,TikTok,122,6,22:15,2026-12-14 22:15,1,1,,20,17,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,X,153,11,08:40,2026-12-14 08:40,2,2,,30,25,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-14,YouTube,25,4,22:00,2026-12-14 22:00,2,1,,30,12,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-14,YouTube,101,4,18:40,2026-12-14 18:40,2,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-14,YouTube,27,1,21:45,2026-12-14 21:45,2,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-14,YouTube,152,9,20:00,2026-12-14 20:00,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-14,YT Music,14,2,20:15,2026-12-14 20:15,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Block Blast!,7,1,20:30,2026-12-15 20:30,1,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Chrome,11,11,14:20,2026-12-15 14:20,4,3,,25,16,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-15,Chrome,40,2,15:30,2026-12-15 15:30,3,2,,35,31,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Clock,8,2,22:30,2026-12-15 22:30,2,2,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Discord,10,1,17:30,2026-12-15 17:30,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Facebook,8,2,18:00,2026-12-15 18:00,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Google Chrome,63,5,14:00,2026-12-15 14:00,3,2,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,Google Classroom,77,5,13:10,2026-12-15 13:10,5,4,,60,56,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-15,Google Classroom,76,9,10:00,2026-12-15 10:00,5,4,,60,51,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-15,Google Classroom,55,2,09:15,2026-12-15 09:15,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,Messenger,27,8,18:50,2026-12-15 18:50,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-15,Messenger,60,7,18:45,2026-12-15 18:45,3,4,,20,8,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-15,Messenger,63,8,17:45,2026-12-15 17:45,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-15,Messenger,15,1,15:00,2026-12-15 15:00,2,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Messenger,40,3,18:30,2026-12-15 18:30,2,3,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,Notes,3,1,20:00,2026-12-15 20:00,3,2,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Photos,10,1,20:00,2026-12-15 20:00,2,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,Spotify,34,5,16:55,2026-12-15 16:55,3,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-15,Spotify,42,4,18:30,2026-12-15 18:30,3,1,,30,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-15,Spotify,28,3,18:45,2026-12-15 18:45,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,TikTok,93,9,20:35,2026-12-15 20:35,1,1,,30,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-15,TikTok,526,5,18:10,2026-12-15 18:10,1,1,,60,25,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-15,TikTok,87,5,18:45,2026-12-15 18:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,X,142,10,12:30,2026-12-15 12:30,2,2,,30,22,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-15,YouTube,21,15,19:30,2026-12-15 19:30,2,1,,30,11,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-15,YouTube,117,4,19:45,2026-12-15 19:45,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-15,YouTube,31,2,22:00,2026-12-15 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-15,YouTube,123,6,21:30,2026-12-15 21:30,2,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-15,YT Music,17,1,07:30,2026-12-15 07:30,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Block Blast!,6,1,22:45,2026-12-16 22:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Bluesky,2,1,17:45,2026-12-16 17:45,2,1,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Camera,5,2,10:15,2026-12-16 10:15,2,1,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Chrome,38,3,19:45,2026-12-16 19:45,3,2,,35,29,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Clock,8,1,23:45,2026-12-16 23:45,2,2,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Discord,9,2,19:45,2026-12-16 19:45,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Facebook,8,1,20:15,2026-12-16 20:15,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Google Chrome,36,1,09:30,2026-12-16 09:30,3,2,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,Google Classroom,99,8,09:50,2026-12-16 09:50,5,4,,60,59,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-16,Google Classroom,108,3,13:00,2026-12-16 13:00,5,4,,60,39,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-16,Google Classroom,32,2,10:45,2026-12-16 10:45,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,Grab,2,1,07:15,2026-12-16 07:15,3,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Messenger,40,13,21:15,2026-12-16 21:15,2,4,,15,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-16,Messenger,54,15,21:30,2026-12-16 21:30,3,4,,20,10,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-16,Messenger,63,4,21:30,2026-12-16 21:30,2,4,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-16,Messenger,14,2,19:15,2026-12-16 19:15,2,3,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Messenger,22,3,20:00,2026-12-16 20:00,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,Mutants,2,2,21:15,2026-12-16 21:15,1,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Notes,3,2,20:45,2026-12-16 20:45,3,2,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Other apps,10,6,19:00,2026-12-16 19:00,2,1,,15,6,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-16,Photos,9,1,13:15,2026-12-16 13:15,2,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Play Store,3,1,14:45,2026-12-16 14:45,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,Spotify,43,8,18:35,2026-12-16 18:35,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-16,Spotify,53,9,20:00,2026-12-16 20:00,3,1,,30,25,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-16,Spotify,17,1,19:15,2026-12-16 19:15,3,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,Teams,3,1,14:15,2026-12-16 14:15,4,4,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,TikTok,118,12,21:40,2026-12-16 21:40,1,1,,30,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-16,TikTok,646,13,20:30,2026-12-16 20:30,1,1,,60,47,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-16,TikTok,56,4,20:15,2026-12-16 20:15,1,1,,20,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,X,115,3,17:20,2026-12-16 17:20,2,2,,30,13,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-16,YouTube,20,3,20:45,2026-12-16 20:45,2,1,,30,22,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-16,YouTube,135,3,20:15,2026-12-16 20:15,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-16,YouTube,30,1,18:15,2026-12-16 18:15,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-16,YouTube,80,4,22:00,2026-12-16 22:00,2,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-16,YT Music,16,1,16:45,2026-12-16 16:45,3,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Block Blast!,6,2,14:00,2026-12-17 14:00,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Bluesky,1,2,20:00,2026-12-17 20:00,2,1,,15,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Camera,4,1,13:30,2026-12-17 13:30,2,1,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Chrome,17,13,09:30,2026-12-17 09:30,4,3,,25,11,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-17,Chrome,34,1,08:00,2026-12-17 08:00,3,2,,35,35,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Clock,7,1,06:00,2026-12-17 06:00,2,2,,10,10,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Discord,8,1,21:00,2026-12-17 21:00,2,2,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Facebook,7,1,21:30,2026-12-17 21:30,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Google Chrome,51,3,13:00,2026-12-17 13:00,3,2,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,Google Classroom,81,6,11:20,2026-12-17 11:20,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-17,Google Classroom,108,7,14:00,2026-12-17 14:00,5,4,,60,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-17,Google Classroom,39,3,14:15,2026-12-17 14:15,5,4,,60,54,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,Grab,1,1,12:30,2026-12-17 12:30,3,3,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Messenger,34,10,20:55,2026-12-17 20:55,2,4,,15,13,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-17,Messenger,68,5,22:15,2026-12-17 22:15,3,4,,20,9,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-17,Messenger,79,14,22:00,2026-12-17 22:00,2,4,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-17,Messenger,13,1,21:30,2026-12-17 21:30,2,3,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Messenger,30,1,21:30,2026-12-17 21:30,2,3,,15,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,Mutants,1,1,22:30,2026-12-17 22:30,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Notes,3,1,09:00,2026-12-17 09:00,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Photos,9,2,16:30,2026-12-17 16:30,2,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Play Store,3,1,18:00,2026-12-17 18:00,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,Spotify,49,9,19:10,2026-12-17 19:10,3,1,,30,23,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-17,Spotify,45,3,07:30,2026-12-17 07:30,3,1,,30,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-17,Spotify,18,2,07:45,2026-12-17 07:45,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,Teams,3,2,16:30,2026-12-17 16:30,4,4,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,TikTok,132,14,22:30,2026-12-17 22:30,1,1,,30,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-17,TikTok,650,10,21:45,2026-12-17 21:45,1,1,,60,54,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-17,TikTok,36,4,20:30,2026-12-17 20:30,1,1,,20,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-17,TikTok,72,3,21:45,2026-12-17 21:45,1,1,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,X,171,3,21:10,2026-12-17 21:10,2,2,,30,22,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-17,YouTube,24,11,22:00,2026-12-17 22:00,2,1,,30,27,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-17,YouTube,121,3,22:10,2026-12-17 22:10,2,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-17,YouTube,27,1,20:30,2026-12-17 20:30,2,1,,30,28,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-17,YouTube,90,6,19:30,2026-12-17 19:30,2,1,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-17,YT Music,14,2,18:00,2026-12-17 18:00,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Block Blast!,7,1,17:15,2026-12-18 17:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Camera,5,1,16:45,2026-12-18 16:45,2,1,,10,6,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Chrome,44,2,12:15,2026-12-18 12:15,3,2,,35,33,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Clock,9,2,07:15,2026-12-18 07:15,2,2,,10,8,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Discord,11,1,22:15,2026-12-18 22:15,2,2,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Facebook,33,8,19:10,2026-12-18 19:10,2,2,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-18,Facebook,9,2,12:45,2026-12-18 12:45,2,2,,20,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Google Chrome,30,3,16:30,2026-12-18 16:30,3,2,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,Google Classroom,92,7,10:40,2026-12-18 10:40,5,4,,60,57,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-18,Google Classroom,103,3,16:20,2026-12-18 16:20,5,4,,60,50,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-18,Google Classroom,26,1,15:45,2026-12-18 15:45,5,4,,60,51,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,Messenger,43,14,22:20,2026-12-18 22:20,2,4,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-18,Messenger,63,12,08:15,2026-12-18 08:15,3,4,,20,14,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-18,Messenger,60,3,08:30,2026-12-18 08:30,2,4,,15,9,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-18,Messenger,16,1,11:45,2026-12-18 11:45,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Messenger,17,1,12:00,2026-12-18 12:00,2,3,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,Mutants,2,1,18:15,2026-12-18 18:15,1,1,,20,18,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Notes,4,1,09:45,2026-12-18 09:45,3,2,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Other apps,9,15,15:30,2026-12-18 15:30,2,1,,15,12,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-18,Photos,11,1,18:45,2026-12-18 18:45,2,1,,20,16,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Play Store,4,2,20:15,2026-12-18 20:15,2,1,,10,4,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,Spotify,41,7,18:05,2026-12-18 18:05,3,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-18,Spotify,51,10,15:10,2026-12-18 15:10,3,1,,30,23,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-18,Spotify,12,2,17:15,2026-12-18 17:15,3,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,TikTok,115,11,21:55,2026-12-18 21:55,1,1,,30,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-18,TikTok,625,18,22:20,2026-12-18 22:20,1,1,,60,39,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-18,TikTok,38,2,22:15,2026-12-18 22:15,1,1,,20,17,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,X,160,12,23:00,2026-12-18 23:00,2,2,,30,29,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-18,YouTube,18,8,19:30,2026-12-18 19:30,2,1,,30,29,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-18,YouTube,165,9,21:00,2026-12-18 21:00,2,1,,30,20,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2althea.csv
+2026-12-18,YouTube,34,2,21:45,2026-12-18 21:45,2,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-18,YouTube,51,2,20:00,2026-12-18 20:00,2,1,,30,30,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-18,YT Music,18,1,20:15,2026-12-18 20:15,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2clark.csv
+2026-12-19,Code,1.013017,,23:24:27,2026-12-19T23:24:27+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,0.2526,,23:25:28,2026-12-19T23:25:28+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,0.0836,,23:46:35,2026-12-19T23:46:35+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.024483,,23:47:20,2026-12-19T23:47:20+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.038283,,23:48:22,2026-12-19T23:48:22+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.013017,,23:49:24,2026-12-19T23:49:24+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.011717,,23:50:25,2026-12-19T23:50:25+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.011717,,23:51:26,2026-12-19T23:51:26+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.008867,,23:52:26,2026-12-19T23:52:26+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.0453,,23:53:27,2026-12-19T23:53:27+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,1.029167,,23:54:30,2026-12-19T23:54:30+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,0.6237,,23:55:32,2026-12-19T23:55:32+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Code,0.68595,,23:56:20,2026-12-19T23:56:20+08:00,,,,,,,,windows_foreground_monitor
+2026-12-19,Google Chrome,22,1,14:00,2026-12-19 14:00,3,2,,30,21,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-19,Google Classroom,70,5,12:15,2026-12-19 12:15,5,4,,60,53,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-19,Google Classroom,20,1,09:15,2026-12-19 09:15,5,4,,60,60,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-19,Messenger,30,9,18:05,2026-12-19 18:05,2,4,,15,15,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-19,Messenger,38,7,12:00,2026-12-19 12:00,3,4,,20,12,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-19,Messenger,12,2,18:30,2026-12-19 18:30,2,3,,15,12,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-19,Other apps,15,7,15:30,2026-12-19 15:30,2,1,,15,8,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-19,Spotify,36,6,16:30,2026-12-19 16:30,3,1,,30,26,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-19,Spotify,10,1,18:45,2026-12-19 18:45,3,1,,30,24,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-19,TikTok,107,10,20:40,2026-12-19 20:40,1,1,,30,11,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2earl.csv
+2026-12-19,TikTok,377,18,23:10,2026-12-19 23:10,1,1,,60,30,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-19,TikTok,31,3,18:45,2026-12-19 18:45,1,1,,20,14,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv
+2026-12-19,X,91,9,08:40,2026-12-19 08:40,2,2,,30,25,00:30,08:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\aaronweek2.csv
+2026-12-19,YouTube,45,2,21:30,2026-12-19 21:30,2,1,,30,27,23:00,07:00,C:\Users\EARL\Desktop\PAMSO PROJ ACAVE\data\raw\week2vince.csv

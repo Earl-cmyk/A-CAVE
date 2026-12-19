@@ -4,7 +4,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta
 
 from data_wrangler import habit_time_suggestion
-from models import predict_application_class, predict_usage
+from models import quadrant_from_ratings, predict_application_class, predict_usage
 
 
 def daily_totals(daily_records):
@@ -32,6 +32,30 @@ def app_analysis(row, tree_model):
         result["quadrant"] = quadrant
         result["action"] = f"{label}."
     return result
+
+
+def predicted_app_access_time(daily_records, application_name, target_date):
+    """Predict an app's usual first-use hour from at least two earlier days."""
+    app_key = _app_key(application_name)
+    times_by_day = defaultdict(list)
+    for row in daily_records:
+        if row["date"] >= target_date or _app_key(row["application_name"]) != app_key:
+            continue
+        access_time = _parse_time(row.get("time_of_access", ""))
+        if access_time:
+            times_by_day[row["date"]].append(access_time)
+    if len(times_by_day) < 2:
+        return None
+
+    hours = defaultdict(int)
+    for access_times in times_by_day.values():
+        hours[min(access_times).hour] += 1
+    predicted_hour = min(hours, key=lambda hour: (-hours[hour], hour))
+    return {
+        "time": f"{predicted_hour:02d}:00",
+        "samples": len(times_by_day),
+        "basis": "most common first-use hour",
+    }
 
 
 def robot_messages(
@@ -139,6 +163,11 @@ def robot_messages(
         target = float(habit.get("target_minutes", 0))
         if target <= 0:
             continue
+        if not habit.get("importance_level") or not habit.get("urgency_level"):
+            messages.append(
+                f"Set importance and urgency ratings for {habit['name']} to enable "
+                "Eisenhower-based habit reminders."
+            )
         activity = sum(
             float(row.get("actual_activity") or 0)
             for row in today_rows
@@ -222,6 +251,229 @@ def robot_messages(
     return messages
 
 
+def scheduled_reminders(
+    daily_records,
+    regression_model,
+    habits,
+    sleep,
+    habit_activities,
+    active_application,
+    active_seconds,
+    now=None,
+):
+    """Return time- or observation-triggered popups supported by the user's data."""
+    now = now or datetime.now()
+    today = now.date().isoformat()
+    current_minute = now.hour * 60 + now.minute
+    reminders = []
+
+    def add(key, kind, message):
+        reminders.append({
+            "key": f"{today}:{key}",
+            "kind": kind,
+            "message": message,
+        })
+
+    today_rows = app_totals_for_date(daily_records, today)
+    if regression_model is not None:
+        latest_limited_rows = {}
+        for row in sorted(daily_records, key=lambda item: item["date"]):
+            if row["date"] >= today or float(row.get("usage_limit_minutes") or 0) <= 0:
+                continue
+            latest_limited_rows[_app_key(row["application_name"])] = row
+        active_key = _app_key(active_application) if active_application else None
+        for app_key, row in latest_limited_rows.items():
+            if app_key == active_key:
+                continue
+            limit = float(row["usage_limit_minutes"])
+            predicted = predict_usage(
+                regression_model, daily_records, today, row["application_name"]
+            )
+            predicted_time = predicted_app_access_time(
+                daily_records, row["application_name"], today
+            )
+            if predicted <= limit or not predicted_time:
+                continue
+            due_time = _parse_time(predicted_time["time"])
+            if current_minute != due_time.hour * 60 + due_time.minute:
+                continue
+            add(
+                f"prediction-time:{app_key}",
+                "prediction",
+                f"You usually start using {row['application_name']} around "
+                f"{predicted_time['time']}. Recent records predict about "
+                f"{predicted:.0f} minutes today, above your {limit:.0f}-minute "
+                "limit. Consider setting a boundary before you open it.",
+            )
+
+    for habit in habits:
+        name = habit["name"]
+        target = float(habit.get("target_minutes", 0))
+        if target <= 0:
+            continue
+        has_ratings = bool(habit.get("importance_level") and habit.get("urgency_level"))
+        quadrant = (
+            quadrant_from_ratings(habit["importance_level"], habit["urgency_level"])
+            if has_ratings else None
+        )
+        if quadrant == "Q4":
+            continue
+        completed = sum(
+            float(row.get("actual_activity") or 0)
+            for row in today_rows
+            if row.get("habit_name", "").strip().casefold() == name.strip().casefold()
+        ) + sum(
+            float(row.get("actual_activity") or 0)
+            for row in habit_activities
+            if row["date"] == today
+            and row["habit_name"].strip().casefold() == name.strip().casefold()
+        )
+        if target > 0 and completed >= target:
+            add(
+                f"habit-complete:{name.casefold()}",
+                "achievement",
+                f"Nice work! You've reached your {target:.0f}-minute goal for "
+                f"{name} today. That's {completed:.0f} minutes logged.",
+            )
+            continue
+
+        reminder_time = _parse_time(habit.get("reminder_time", ""))
+        suggestion = habit_time_suggestion(name, habit_activities)
+        suggested_time = _parse_time(suggestion["time"]) if suggestion else None
+        planned_time = reminder_time or suggested_time
+        if has_ratings:
+            due_time = None
+            description = ""
+            if quadrant == "Q1":
+                due = True
+                description = "Q1: important and urgent, so this is your first priority"
+            else:
+                due = False
+                if planned_time:
+                    due_time = (
+                        _offset_time(planned_time, 60)
+                        if quadrant == "Q3" else planned_time
+                    )
+                    if due_time:
+                        due = current_minute == due_time.hour * 60 + due_time.minute
+                        description = (
+                            f"Q3: a later nudge after your planned time "
+                            f"({due_time.strftime('%H:%M')})"
+                            if quadrant == "Q3"
+                            else f"Q2: your planned time ({due_time.strftime('%H:%M')})"
+                        )
+            if due:
+                progress = (
+                    f" Your logged progress is {completed:.0f} of {target:.0f} "
+                    "minutes today."
+                    if target > 0 else ""
+                )
+                add(
+                    f"habit:{name.casefold()}",
+                    "habit",
+                    f"Ready for {name}? {description}.{progress}",
+                )
+        else:
+            due_times = []
+            if reminder_time:
+                due_times.append(("custom", reminder_time))
+            if suggested_time and (
+                not reminder_time or suggested_time.hour != reminder_time.hour
+            ):
+                due_times.append(("learned", suggested_time))
+            for source, due_time in due_times:
+                if current_minute == due_time.hour * 60 + due_time.minute:
+                    description = (
+                        "your saved reminder" if source == "custom"
+                        else f"your usual time from {suggestion['samples']} logged sessions"
+                    )
+                    progress = (
+                        f" Your logged progress is {completed:.0f} of {target:.0f} "
+                        "minutes today."
+                        if target > 0 else ""
+                    )
+                    add(
+                        f"habit:{name.casefold()}",
+                        "habit",
+                        f"Ready for {name}? It's {description}.{progress}",
+                    )
+                    break
+
+    if sleep.get("sleep_end"):
+        goal_hours = float(sleep.get("sleep_goal_hours", 8))
+        bedtime = (
+            _time_to_minutes(sleep["sleep_end"]) - int(goal_hours * 60)
+        ) % (24 * 60)
+        wind_down = (bedtime - 30) % (24 * 60)
+        if current_minute == wind_down:
+            if active_application:
+                message = (
+                    f"Wind-down time: you're using {active_application}. Save your work "
+                    f"and consider closing it now to aim for lights-out at "
+                    f"{_minutes_to_time(bedtime)} and your {goal_hours:g}-hour sleep goal."
+                )
+            else:
+                message = (
+                    f"Wind-down time. Start wrapping up and aim for lights-out at "
+                    f"{_minutes_to_time(bedtime)} for your {goal_hours:g}-hour sleep goal."
+                )
+            add("sleep:wind-down", "sleep", message)
+
+    if active_application:
+        active_key = _app_key(active_application)
+        matching_rows = [
+            row for row in today_rows
+            if _app_key(row["application_name"]) == active_key
+        ]
+        used_minutes = sum(float(row["usage_duration"]) for row in matching_rows)
+        active_minutes = max(0.0, float(active_seconds)) / 60
+        limit_row = next((
+            row for row in matching_rows
+            if float(row.get("usage_limit_minutes") or 0) > 0
+            and used_minutes + active_minutes >= float(row["usage_limit_minutes"])
+        ), None)
+        if limit_row:
+            limit = float(limit_row["usage_limit_minutes"])
+            add(
+                f"limit:{active_key}",
+                "limit",
+                f"You've reached your {limit:.0f}-minute limit for "
+                f"{active_application}. Save anything important, then consider "
+                "closing the app for today.",
+            )
+        elif active_minutes >= 45:
+            add(
+                f"break:{active_key}",
+                "break",
+                f"You've been using {active_application} continuously for about "
+                f"{active_minutes:.0f} minutes. Consider a short screen break.",
+            )
+        elif regression_model is not None:
+            for row in matching_rows:
+                limit = float(row.get("usage_limit_minutes") or 0)
+                if limit <= 0:
+                    continue
+                predicted = predict_usage(
+                    regression_model, daily_records, today, row["application_name"]
+                )
+                if predicted > limit:
+                    add(
+                        f"prediction:{active_key}",
+                        "prediction",
+                        f"You're using {active_application}. Your Linear Regression estimate "
+                        f"is {predicted:.0f} minutes today, above your {limit:.0f}-minute "
+                        "limit. Consider wrapping up.",
+                    )
+                    break
+
+    return reminders
+
+
+def _app_key(name):
+    normalized = name.strip().casefold()
+    return normalized[:-4] if normalized.endswith(".exe") else normalized
+
+
 def _parse_time(value):
     if not value:
         return None
@@ -231,6 +483,15 @@ def _parse_time(value):
         except ValueError:
             pass
     return None
+
+
+def _offset_time(value, minutes):
+    total_minutes = value.hour * 60 + value.minute + minutes
+    if total_minutes >= 24 * 60:
+        return None
+    return datetime.strptime(
+        f"{total_minutes // 60:02d}:{total_minutes % 60:02d}", "%H:%M"
+    ).time()
 
 
 def _within_next_minutes(target, minutes):

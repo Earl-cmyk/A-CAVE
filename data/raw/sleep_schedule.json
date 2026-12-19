@@ -1,4 +1,5 @@
 {
   "sleep_start": "23:00",
-  "sleep_end": "07:00"
+  "sleep_end": "07:00",
+  "sleep_goal_hours": 8.0
 }

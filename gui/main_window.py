@@ -7,14 +7,22 @@ from tkinter import filedialog, messagebox, ttk
 from gui import dialogs
 from gui.dashboard import Dashboard
 from gui.robot_companion import RobotCompanion
+from gui.robot_popup import RobotPopup
+from gui.usage_explorer import UsageExplorer
 from models import predict_usage
-from recommendation_engine import app_analysis, nighttime_usage_records, robot_messages
+from recommendation_engine import (
+    app_analysis, nighttime_usage_records, quadrant_from_ratings, robot_messages,
+    scheduled_reminders,
+)
 
 
 class DesktopAssistant(tk.Tk):
     def __init__(self, service):
         super().__init__()
         self.service = service
+        self._seen_reminders = set()
+        self._reminder_queue = []
+        self._active_popup = None
         self.title("A-CAVE • your screen-time buddy")
         self.geometry("850x650")
         self.minsize(740, 560)
@@ -26,6 +34,7 @@ class DesktopAssistant(tk.Tk):
         self.protocol("WM_DELETE_WINDOW", self._on_close)
         self.refresh()
         self.after(60000, self._periodic_checkin)
+        self.after(1000, self._check_reminders)
 
     def _configure_style(self):
         style = ttk.Style(self)
@@ -58,11 +67,18 @@ class DesktopAssistant(tk.Tk):
         self.dashboard = Dashboard(self.tabs, self.service)
         self.tabs.add(self.dashboard, text="Dashboard")
 
+        self.usage_explorer = UsageExplorer(self.tabs)
+        self.tabs.add(self.usage_explorer, text="Data & predictions")
+
         apps_tab = ttk.Frame(self.tabs, padding=14)
         self.tabs.add(apps_tab, text="Applications")
         ttk.Label(
             apps_tab,
-            text="App ratings and daily limits are your input. Categories are predicted by the trained Decision Tree.",
+            text=(
+                "App ratings and daily limits are your input. Categories are predicted by the trained "
+                "Decision Tree. Limit pop-ups are scheduled at the usual first-use hour after 2+ "
+                "recorded days when the usage forecast exceeds your saved limit."
+            ),
             wraplength=760,
         ).pack(anchor="w", pady=(0, 10))
         columns = ("app", "date", "minutes", "launches", "classification", "action", "prediction")
@@ -81,13 +97,19 @@ class DesktopAssistant(tk.Tk):
 
         habits_tab = ttk.Frame(self.tabs, padding=14)
         self.tabs.add(habits_tab, text="Habits & sleep")
+        ttk.Label(
+            habits_tab,
+            text="Habit reminders: Q1 now, Q2 at the planned time, Q3 one hour later, Q4 no automatic popup.",
+            wraplength=760,
+        ).pack(anchor="w", pady=(0, 10))
         self.habit_table = ttk.Treeview(
-            habits_tab, columns=("name", "target", "actual", "status", "reminder"),
+            habits_tab, columns=("name", "target", "actual", "status", "matrix", "reminder"),
             show="headings", height=8,
         )
         for column, title, width in (
             ("name", "Habit", 180), ("target", "Target", 100), ("actual", "Recorded today", 130),
-            ("status", "Status", 120), ("reminder", "Reminder", 250),
+            ("status", "Status", 120), ("matrix", "Eisenhower", 90),
+            ("reminder", "Reminder", 200),
         ):
             self.habit_table.heading(column, text=title)
             self.habit_table.column(column, width=width)
@@ -107,13 +129,17 @@ class DesktopAssistant(tk.Tk):
         ttk.Label(robot_tab, text="A data-based check-in", font=("Segoe UI", 14, "bold")).pack(anchor="w", pady=(0, 12))
         self.robot = RobotCompanion(robot_tab)
         self.robot.pack(fill="x")
-        ttk.Button(robot_tab, text="Check in with me", command=self.refresh).pack(anchor="e", pady=14)
+        robot_controls = ttk.Frame(robot_tab)
+        robot_controls.pack(anchor="e", pady=14)
+        ttk.Button(robot_controls, text="Check in with me", command=self.refresh).pack(side="left", padx=4)
+        ttk.Button(robot_controls, text="Test pop-up", command=self.test_popup).pack(side="left", padx=4)
         self.source_note = ttk.Label(robot_tab, text="", wraplength=760)
         self.source_note.pack(anchor="w", pady=(8, 0))
 
     def refresh(self):
         self.service.refresh()
         self.dashboard.refresh()
+        self.usage_explorer.refresh(self.service)
         self._refresh_apps()
         self._refresh_habits_and_sleep()
         messages = robot_messages(
@@ -176,8 +202,14 @@ class DesktopAssistant(tk.Tk):
             )
             target = float(habit.get("target_minutes", 0))
             status = "Complete" if target > 0 and actual >= target else "In progress"
+            matrix = (
+                quadrant_from_ratings(habit["importance_level"], habit["urgency_level"])
+                if habit.get("importance_level") and habit.get("urgency_level")
+                else "Rate habit"
+            )
             self.habit_table.insert("", "end", values=(
-                habit["name"], f"{target:.0f} min", f"{actual:.0f} min", status, habit.get("reminder", ""),
+                habit["name"], f"{target:.0f} min", f"{actual:.0f} min", status,
+                matrix, habit.get("reminder", ""),
             ))
         schedule = self.service.sleep_schedule
         if schedule.get("sleep_start") and schedule.get("sleep_end"):
@@ -241,7 +273,15 @@ class DesktopAssistant(tk.Tk):
             messagebox.showerror("Rating not saved", str(error), parent=self)
 
     def edit_habit(self):
-        values = dialogs.edit_habit(self)
+        selected = self.habit_table.selection()
+        existing = None
+        if selected:
+            name = self.habit_table.item(selected[0], "values")[0]
+            existing = next(
+                (habit for habit in self.service.habits if habit["name"] == name),
+                None,
+            )
+        values = dialogs.edit_habit(self, existing)
         if not values:
             return
         try:
@@ -277,6 +317,70 @@ class DesktopAssistant(tk.Tk):
     def _periodic_checkin(self):
         self.refresh()
         self.after(60000, self._periodic_checkin)
+
+    def test_popup(self):
+        self._reminder_queue.append({
+            "key": "test:popup",
+            "kind": "habit",
+            "message": "Pop-up test: your A-CAVE robot can slide in here with a reminder.",
+        })
+        self._present_next_reminder()
+
+    def _check_reminders(self):
+        if not self.winfo_exists():
+            return
+        import datetime
+
+        now = datetime.datetime.now()
+        today_prefix = f"{now.date().isoformat()}:"
+        self._seen_reminders = {
+            key for key in self._seen_reminders if key.startswith(today_prefix)
+        }
+        tracker = self.service.tracker
+        if tracker and tracker.is_running:
+            active_application, active_seconds = tracker.active_application_snapshot()
+        else:
+            active_application, active_seconds = None, 0.0
+        due = scheduled_reminders(
+            self.service.daily_records,
+            self.service.regression_model,
+            self.service.habits,
+            self.service.sleep_schedule,
+            self.service.habit_activities,
+            active_application,
+            active_seconds,
+            now,
+        )
+        for reminder in due:
+            if reminder["key"] not in self._seen_reminders:
+                self._seen_reminders.add(reminder["key"])
+                self._reminder_queue.append(reminder)
+        self._present_next_reminder()
+        self.after(15000, self._check_reminders)
+
+    def _present_next_reminder(self):
+        if self._active_popup is not None or not self._reminder_queue:
+            return
+        reminder = self._reminder_queue.pop(0)
+        self._active_popup = RobotPopup(
+            self,
+            reminder,
+            self._popup_closed,
+            self._snooze_reminder,
+        )
+
+    def _popup_closed(self):
+        self._active_popup = None
+        self._present_next_reminder()
+
+    def _snooze_reminder(self, reminder):
+        self.after(10 * 60 * 1000, lambda: self._show_snoozed_reminder(reminder))
+
+    def _show_snoozed_reminder(self, reminder):
+        if not self.winfo_exists():
+            return
+        self._reminder_queue.append(reminder)
+        self._present_next_reminder()
 
     def toggle_tracking(self):
         self.service.toggle_live_tracking()
