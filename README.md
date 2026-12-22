@@ -24,7 +24,7 @@ Predictions are estimates, not measurements or guarantees. The models are retrai
 
 The weekly CSV files in `data\raw\` are combined into one dataset. The processing code groups records by **date and application name** and adds their usage together. It does not keep a separate person identifier.
 
-That means records from different weekly files can be combined as if they describe the same pool of app use. The generated `week1earl.csv` and `week2earl.csv` entries are examples, not verified device measurements. Forecasts trained on these mixed files are not reliable estimates of one person's actual screen time. For personal results, import real exports for one person and avoid mixing them with other people's files.
+That means records from different weekly files can be combined as if they describe the same pool of app use. Forecasts trained on these mixed files are not reliable estimates of one person's actual screen time. For personal results, import real exports for one person and avoid mixing them with other people's files.
 
 ## How data is processed
 
@@ -114,6 +114,12 @@ py acave.py
 ```
 
 The requirements file installs scikit-learn. The desktop interface uses Python's built-in Tkinter library.
+
+## Build the Windows desktop app
+
+On Windows, run `build.bat` from the project folder. It installs the build requirements and creates the one-folder application at `dist\A-CAVE\A-CAVE.exe`.
+
+The packaged app stores writable data in `%LOCALAPPDATA%\A-CAVE`. On first launch it copies the bundled datasets there only when a corresponding file does not already exist. Existing user data is not overwritten.
 
 ## App tutorial
 

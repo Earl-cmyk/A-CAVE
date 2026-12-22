@@ -8,8 +8,9 @@ import threading
 from datetime import datetime
 from pathlib import Path
 
+from runtime_paths import ROOT
 
-ROOT = Path(__file__).resolve().parent
+
 RAW_DIR = ROOT / "data" / "raw"
 RAW_FILE = RAW_DIR / "screen_time_data.csv"
 LOG_DIR = ROOT / "data" / "logs"

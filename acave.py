@@ -6,7 +6,6 @@ import json
 import logging
 import math
 from datetime import datetime
-from pathlib import Path
 
 from data_cleaner import CLEAN_FILE, clean_file, normalize_application_name
 from data_collector import (
@@ -20,10 +19,10 @@ from data_wrangler import (
 )
 from gui.main_window import DesktopAssistant
 from models import train_decision_tree, train_linear_regression
+from runtime_paths import ROOT, initialize_user_data
 from windows_tracker import WindowsForegroundTracker
 
 
-ROOT = Path(__file__).resolve().parent
 RATINGS_FILE = RAW_DIR / "application_ratings.csv"
 HABITS_FILE = RAW_DIR / "habits.json"
 SLEEP_FILE = RAW_DIR / "sleep_schedule.json"
@@ -33,6 +32,7 @@ class ACaveService:
     """Coordinates local persistence, processing, models, and recommendations."""
 
     def __init__(self):
+        initialize_user_data()
         RAW_DIR.mkdir(parents=True, exist_ok=True)
         CLEAN_FILE.parent.mkdir(parents=True, exist_ok=True)
         LOG_DIR.mkdir(parents=True, exist_ok=True)

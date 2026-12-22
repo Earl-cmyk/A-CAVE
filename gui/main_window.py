@@ -10,6 +10,7 @@ from gui.robot_companion import RobotCompanion
 from gui.robot_popup import RobotPopup
 from gui.usage_explorer import UsageExplorer
 from models import predict_usage
+from runtime_paths import ICON_FILE
 from recommendation_engine import (
     app_analysis, nighttime_usage_records, quadrant_from_ratings, robot_messages,
     scheduled_reminders,
@@ -24,6 +25,8 @@ class DesktopAssistant(tk.Tk):
         self._reminder_queue = []
         self._active_popup = None
         self.title("A-CAVE • your screen-time buddy")
+        if ICON_FILE.is_file():
+            self.iconbitmap(str(ICON_FILE))
         self.geometry("850x650")
         self.minsize(740, 560)
         self.configure(bg="#f5f2eb")
